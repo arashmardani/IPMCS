@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Dependencies and builds
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# Local/editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Local data and backups
+*.sqlite
+*.db
+backups/
+uploads/
